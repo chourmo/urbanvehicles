@@ -1,6 +1,6 @@
 [project]
 name = "urbanvehicles"
-version = "0.1.0"
+version = "0.1.1"
 description = "Vehicles in the city: parking, fleet, and later road accidents and deliveries"
 license = "MIT"
 readme = "README.md"
@@ -78,7 +78,7 @@ format = "ruff format src tests"
 
 [tool.pixi.package]
 name = "urbanvehicles"
-version = "0.1.0"
+version = "0.1.1"
 
 [tool.pixi.package.build]
 backend = { name = "pixi-build-python", version = "0.*" }

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 (2026-12-31)
+
+- provenancehelpers 0.3 is accepted (`>=0.2.0,<0.4`), so that the package installs
+  beside cataloghelpers 1.2.
+
 ## 0.1.0 (2026-12-30)
 
 First version, from the local prototype urbanparking.
